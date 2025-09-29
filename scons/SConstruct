@@ -1,0 +1,9 @@
+env = Environment()
+
+env.Append(CCFLAGS = ['/EHsc'])
+# env.Append(LINKFLAGS = ['-Wl,--rpath,/usr/local/lib/'])
+
+m = env.Program(target='main', source=['main.cpp'])
+
+Default(m)
+
